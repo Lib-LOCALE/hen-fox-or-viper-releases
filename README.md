@@ -1,7 +1,7 @@
-# Hen, Fox or Viper?
+# Poule Renard Vipère
 
-Builds only: the game downloads its updates from these releases. No source code here.
+Le renard attrape la poule, la poule attrape la vipère, la vipère attrape le renard.
 
-Play, download and follow the game: https://mammothgame.itch.io/hen-fox-or-viper
+Cette page ne contient que les versions du jeu, sans code source. Le jeu y prend ses mises à jour.
 
-Discord: https://discord.gg/8augkhWMPf
+Télécharger le jeu, suivre les nouveautés et signaler un bug : le Discord Mammoth Games, https://discord.gg/8augkhWMPf
